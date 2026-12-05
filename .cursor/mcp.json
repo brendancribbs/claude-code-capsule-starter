@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "noland-context-capsules": {
+      "type": "http",
+      "url": "https://capsules.nolandsoftwarellc.com/mcp/readonly"
+    }
+  }
+}
