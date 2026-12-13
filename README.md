@@ -54,6 +54,8 @@ Run the tests with `python -m unittest discover -s tests` (offline) or `CAPSULES
 The free capsules are samples. The store lists 51 capsules, 48 paid and 3 free (`browser-support-decisions`, `web-platform-baseline` and `live-llm-cloud-gpu-pricing-matrix`, free for a limited time). The full MCP endpoint `https://capsules.nolandsoftwarellc.com/mcp` adds `buy_capsule`, which only opens a checkout page for a person to pay. Swap the URL in the config if you want it.
 
 - Store: https://capsules.nolandsoftwarellc.com
+- Drop-in 10-line rule snippets (copy-paste page): https://capsules.nolandsoftwarellc.com/rules (also mirrored in `snippets/` for `CLAUDE.md`, `GEMINI.md`, `.cursorrules`, `.cursor/rules/noland-capsules.mdc`, `AGENTS.md`, `.clinerules`, and `.github/copilot-instructions.md`)
+- Browser playground & token-burn simulator: https://capsules.nolandsoftwarellc.com/playground
 - Agent catalog: https://capsules.nolandsoftwarellc.com/llms.txt
 - API spec: https://capsules.nolandsoftwarellc.com/openapi.json
 - Request a dataset: https://github.com/brendancribbs/noland-context-capsules-skill/discussions
