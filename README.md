@@ -36,8 +36,8 @@ Real output:
 ```
 server: noland-context-capsules 0.2.0
 tools: download_free_sample, preview_capsule, search_capsules
-free capsules: browser-support-decisions, live-llm-cloud-gpu-pricing-matrix, web-platform-baseline
-downloaded browser-support-decisions: 4469 bytes, sha256 verified 359167baf2da4c5f931be45afa6bf23ae16f7b614dc3ca1a138edda2a1aabefc
+free capsules: anthropic-api-2026-10-21-migration-traps, browser-support-decisions, live-llm-cloud-gpu-pricing-matrix, top-25-ai-coding-hallucinations-2026, web-platform-baseline
+downloaded anthropic-api-2026-10-21-migration-traps: 34102 bytes, sha256 verified 028e4ac9b17498893a4d46f12333719461ba18f57990334ff9ad4ebbfc5c8dce
 OK
 ```
 
@@ -51,7 +51,7 @@ Run the tests with `python -m unittest discover -s tests` (offline) or `CAPSULES
 
 ## Going further
 
-The free capsules are samples. The store lists 51 capsules, 48 paid and 3 free (`browser-support-decisions`, `web-platform-baseline` and `live-llm-cloud-gpu-pricing-matrix`, free for a limited time). The full MCP endpoint `https://capsules.nolandsoftwarellc.com/mcp` adds `buy_capsule`, which only opens a checkout page for a person to pay. Swap the URL in the config if you want it.
+The free capsules are samples. The store lists 152 capsules, 147 paid and 5 free (`browser-support-decisions`, `web-platform-baseline`, `live-llm-cloud-gpu-pricing-matrix` (free for a limited time), `anthropic-api-2026-10-21-migration-traps` and `top-25-ai-coding-hallucinations-2026`; counts checked against the live store on 2026-12-12). The full MCP endpoint `https://capsules.nolandsoftwarellc.com/mcp` adds `buy_capsule`, which only opens a checkout page for a person to pay. Swap the URL in the config if you want it.
 
 - Store: https://capsules.nolandsoftwarellc.com
 - Drop-in 10-line rule snippets (copy-paste page): https://capsules.nolandsoftwarellc.com/rules (also mirrored in `snippets/` for `CLAUDE.md`, `GEMINI.md`, `.cursorrules`, `.cursor/rules/noland-capsules.mdc`, `AGENTS.md`, `.clinerules`, and `.github/copilot-instructions.md`)
