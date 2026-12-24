@@ -8,4 +8,4 @@ Ask your agent:
 
 > Check these three things in my repo. Cite the file and line for each finding. Don’t edit anything yet.
 
-See the [official Tailwind upgrade guide](https://tailwindcss.com/docs/upgrade-guide). Try the [free Context Capsules starter ZIP](https://capsules.nolandsoftwarellc.com/v1/capsules/top-25-ai-coding-hallucinations-2026/sample), or get the [15-check Tailwind pack ($5.99)](https://capsules.nolandsoftwarellc.com/capsules/tailwindcss-v3-to-v4-migration-traps?utm_source=github&utm_medium=guide&utm_campaign=tailwind-first-sale).
+See the [official Tailwind upgrade guide](https://tailwindcss.com/docs/upgrade-guide). Try the [free Context Capsules starter ZIP](https://capsules.nolandsoftwarellc.com/v1/capsules/top-25-ai-coding-hallucinations-2026/sample), or get the [15-check Tailwind pack (included with All Access, $5/month or $49/year)](https://capsules.nolandsoftwarellc.com/capsules/tailwindcss-v3-to-v4-migration-traps?utm_source=github&utm_medium=guide&utm_campaign=tailwind-first-sale).
